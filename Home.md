@@ -7,3 +7,6 @@ https://drive.google.com/drive/folders/1LdqNjgRioYKXXhZNCdHWB9-T3pZiAY8p?usp=sha
 
 ## コード管理
 https://docs.google.com/spreadsheets/d/1uYSyT_FSR57QzjH-C8xEEWb_DdprNCochr94Y0NVY-Y/edit?usp=sharing
+
+## 画面デザイン
+https://drive.google.com/drive/folders/1FrAGhP_ojgXq4KegHl2jho9f3jSQBP4q?usp=sharing
