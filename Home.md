@@ -12,5 +12,5 @@ https://docs.google.com/spreadsheets/d/1uYSyT_FSR57QzjH-C8xEEWb_DdprNCochr94Y0NV
 https://drive.google.com/drive/folders/1FrAGhP_ojgXq4KegHl2jho9f3jSQBP4q?usp=sharing
 
 ## 環境構築
-### https://github.com/YT-travelers/spot-share/wiki/%E7%94%BB%E9%9D%A2%EF%BC%88Windows%EF%BC%89
+### [環境構築（画面）](https://github.com/YT-travelers/spot-share/wiki/%E7%94%BB%E9%9D%A2%EF%BC%88Windows%EF%BC%89)
 
