@@ -15,4 +15,4 @@ https://drive.google.com/drive/folders/1FrAGhP_ojgXq4KegHl2jho9f3jSQBP4q?usp=sha
 * [環境構築（フロント）](https://github.com/YT-travelers/spot-share/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%EF%BC%88%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%EF%BC%89)
 
 ## メモ
-issueのbody検索　「in:body 検索文字列」
+* issueのbody検索　「in:body 検索文字列」
