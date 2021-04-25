@@ -15,4 +15,6 @@ https://drive.google.com/drive/folders/1FrAGhP_ojgXq4KegHl2jho9f3jSQBP4q?usp=sha
 * [環境構築（フロント）](https://github.com/YT-travelers/spot-share/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%EF%BC%88%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%EF%BC%89)
 
 ## メモ
+* [サーバーコマンド関連](https://github.com/YT-travelers/spot-share/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E9%96%A2%E9%80%A3)
+* 
 * issueのbody検索　「in:body 検索文字列」
