@@ -1,8 +1,11 @@
 ## 仕様書
+**画面仕様書**
+
 * [ルート作成ページ](https://github.com/YT-travelers/spot-share/wiki/%E3%83%AB%E3%83%BC%E3%83%88%E4%BD%9C%E6%88%90%E3%83%9A%E3%83%BC%E3%82%B8)
 * [観光地登録ページ](https://github.com/YT-travelers/spot-share/wiki/%E8%A6%B3%E5%85%89%E5%9C%B0%E7%99%BB%E9%8C%B2%E3%83%9A%E3%83%BC%E3%82%B8)
 
-[画像アップロード（削除）方式仕様](https://github.com/YT-travelers/spot-share/wiki/%E7%94%BB%E5%83%8F%E3%82%A2%E3%83%83%E3%83%97%E3%83%AD%E3%83%BC%E3%83%89%EF%BC%88%E5%89%8A%E9%99%A4%EF%BC%89%E6%96%B9%E5%BC%8F%E4%BB%95%E6%A7%98)
+**方式仕様書**
+* [画像アップロード（削除）方式仕様](https://github.com/YT-travelers/spot-share/wiki/%E7%94%BB%E5%83%8F%E3%82%A2%E3%83%83%E3%83%97%E3%83%AD%E3%83%BC%E3%83%89%EF%BC%88%E5%89%8A%E9%99%A4%EF%BC%89%E6%96%B9%E5%BC%8F%E4%BB%95%E6%A7%98)
 
 ## テーブル定義  
 https://drive.google.com/drive/folders/1LdqNjgRioYKXXhZNCdHWB9-T3pZiAY8p?usp=sharing
