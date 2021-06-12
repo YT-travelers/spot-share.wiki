@@ -7,14 +7,10 @@
 **方式仕様書**
 * [画像アップロード（削除）方式仕様](https://github.com/YT-travelers/spot-share/wiki/%E7%94%BB%E5%83%8F%E3%82%A2%E3%83%83%E3%83%97%E3%83%AD%E3%83%BC%E3%83%89%EF%BC%88%E5%89%8A%E9%99%A4%EF%BC%89%E6%96%B9%E5%BC%8F%E4%BB%95%E6%A7%98)
 
-## テーブル定義  
-https://drive.google.com/drive/folders/1LdqNjgRioYKXXhZNCdHWB9-T3pZiAY8p?usp=sharing
-
-## コード管理
-https://docs.google.com/spreadsheets/d/1uYSyT_FSR57QzjH-C8xEEWb_DdprNCochr94Y0NVY-Y/edit?usp=sharing
-
-## 画面デザイン
-https://drive.google.com/drive/folders/1FrAGhP_ojgXq4KegHl2jho9f3jSQBP4q?usp=sharing
+## その他
+* [テーブル定義](https://drive.google.com/drive/folders/1LdqNjgRioYKXXhZNCdHWB9-T3pZiAY8p?usp=sharing)
+* [コード管理](https://docs.google.com/spreadsheets/d/1uYSyT_FSR57QzjH-C8xEEWb_DdprNCochr94Y0NVY-Y/edit?usp=sharing)
+* [画面デザイン](https://drive.google.com/drive/folders/1FrAGhP_ojgXq4KegHl2jho9f3jSQBP4q?usp=sharing)
 
 ## 環境構築
 * [環境構築（フロント）](https://github.com/YT-travelers/spot-share/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%EF%BC%88%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%EF%BC%89)
